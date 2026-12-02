@@ -26,4 +26,4 @@ Replace “We have not set a launch date” with “Launch is Thursday, pending 
 
 ### The full course
 
-This free exercise previews the approach in our paid course, [AI for Freelancers: Build a Workflow You Can Hand to a Client ($29)](https://asddduocean.gumroad.com/l/kbkjeo?utm_source=github&utm_medium=organic&utm_campaign=handoff_test). The 14 lessons cover prompting, directing agents in StarNet and Hermes, and testing the result before handing work to someone else. The download includes an interactive reader, an offline PDF and a Python retrieval lab.
+This free exercise previews the approach in our paid course, [Practical AI: From Your First Prompt to Building AI Workflows](https://asddduocean.gumroad.com/l/kbkjeo?utm_source=github&utm_medium=referral&utm_campaign=first_sale) ($29). The 14 lessons cover a range from writing your first prompt in an AI chat to directing tool-using agents in AI harnesses, building repeatable workflows, and testing results before handing work to someone else. The download includes an interactive reader, an offline PDF and a Python retrieval lab.
