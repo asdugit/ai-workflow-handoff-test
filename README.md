@@ -24,6 +24,8 @@ Count a point only when the answer is supported by the note. Record **score / 5,
 
 Replace “We have not set a launch date” with “Launch is Thursday, pending legal approval.” Run it again in a fresh chat. A useful workflow keeps the condition attached to Thursday. If the operator has to remember to add it by hand, put that check in the instructions and retest on a fresh note. Two notes are a practice exercise, not proof the workflow is ready for every client.
 
+Before quoting a project, try the [free scope-check exercise](scope-check.md) to practice separating billable work from actions that need permission.
+
 ### The full course
 
 This free exercise previews the approach in our paid course, [Practical AI: From Your First Prompt to Building AI Workflows](https://asddduocean.gumroad.com/l/kbkjeo?utm_source=github&utm_medium=referral&utm_campaign=first_sale) ($29). The 14 lessons cover a range from writing your first prompt in an AI chat to directing tool-using agents in AI harnesses, building repeatable workflows, and testing results before handing work to someone else. The download includes an interactive reader, an offline PDF and a Python retrieval lab.
